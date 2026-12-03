@@ -33,11 +33,10 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/seedi-game.gif" width="100%" alt="씨앗이 뉴스 게임 — 씨앗이와 대화하고, 편지를 만나는 작은 우체국. — 게임 해보기" /></a></td>
-<td width="50%" align="center" valign="top"><a href="assets/seedi-shortform-video.mp4"><img src="assets/seedi-shortform.gif" width="100%" alt="씨앗이 AI 숏폼 — 캐릭터 장면 연출 · Higgsfield 영상 제작 — 원본 영상 보기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="assets/seedi-animation.mp4"><img src="assets/seedi-animation.png" width="100%" alt="씨앗이 애니메이션 — 엄마가 밤새 만든 가방이 터졌다 · 세로형 숏폼 — 영상 보기" /></a></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="100%" alt="씨앗이 컴퍼니 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와. — 상황판 열기" /></a></td>
-<td width="50%" align="center" valign="top"><a href="assets/seedi-animation.mp4"><img src="assets/seedi-animation.png" width="100%" alt="씨앗이 애니메이션 — 엄마가 밤새 만든 가방이 터졌다 · 세로형 숏폼 — 영상 보기" /></a></td>
+<td colspan="2" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="49%" alt="씨앗이 컴퍼니 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와. — 상황판 열기" /></a></td>
 </tr>
 </table>
 <br /><br />
@@ -88,6 +87,8 @@
 
 <table>
 <tr><th>분야</th><th>직접 만든 스킬</th><th>하는 일</th></tr>
+<tr><td rowspan="2" align="center">AI 에이전트<br />· MVP</td><td><a href="ai-skills/popup-research-agent/">팝업 리서치 에이전트</a></td><td>경쟁 캐릭터 팝업을 매주 출처와 함께 모으고 후보 추리기 · 4시간 → 1시간</td></tr>
+<tr><td><a href="ai-skills/medicube-ad-mvp/">메디큐브 광고 MVP</a></td><td>매일 아침 경쟁사 광고 조사 45분 → 10분 이하, 설계서·제안서·파일럿 결과</td></tr>
 <tr><td rowspan="4" align="center">조사·기획</td><td><a href="ai-skills/mvp-research-design/SKILL.md">mvp-research-design</a></td><td>손으로 하던 경쟁사 조사를 AI 에이전트로 줄이는 MVP 설계서</td></tr>
 <tr><td><a href="ai-skills/persona-cjm/SKILL.md">persona-cjm</a></td><td>5-Whys 퍼소나 · 고객여정지도 · 페인포인트 우선순위 기획서</td></tr>
 <tr><td><a href="ai-skills/persona-journey/SKILL.md">persona-journey</a></td><td>고객·브랜드 페르소나 설계와 리뷰 데이터로 가설 검증</td></tr>

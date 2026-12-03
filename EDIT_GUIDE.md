@@ -26,7 +26,6 @@ README.md 안에 ①~⑨ 번호 메모를 달아 두었어요. 메모는 GitHub 
 | btn-instagram.png / btn-game.png / btn-company.png / btn-brunch.png | 바로가기 버튼 4개 |
 | section-ai.png / section-video.png / section-brand.png | 섹션 제목 띠 |
 | seedi-game.gif | 씨앗이 뉴스 게임 (움직이는 카드) |
-| seedi-shortform.gif / seedi-shortform-video.mp4 | 씨앗이 AI 숏폼 카드 / 눌렀을 때 원본 영상 |
 | seedi-company.png | 씨앗이 컴퍼니 상황판 카드 |
 | seedi-animation.png / seedi-animation.mp4 | 씨앗이 애니메이션 카드 / 눌렀을 때 영상 |
 | gift-film.png | 단편영화 〈선물〉 카드 (영상은 구글 드라이브 링크) |

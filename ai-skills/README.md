@@ -21,6 +21,13 @@ CJ AX 부트캠프에서 직접 만든 Claude 스킬입니다. 폴더마다 `SKI
 | [`higgs-explainer-studio`](./higgs-explainer-studio/SKILL.md) | 주제·스크립트·링크로 한국어 내레이션이 들어간 페이스리스 설명 영상(최대 3분)을 끝까지 제작한다. |
 | [`higgs-logo-studio`](./higgs-logo-studio/SKILL.md) | 질문 4개만 답하면 쓸 수 있는 로고 시안 4장 → 다듬기 → 투명 PNG·파비콘·HEX까지 세트로 만든다(기존 로고 진단·수정도 가능). |
 
+## 에이전트 · MVP 실행 사례
+
+| 폴더 | 설명 |
+|---|---|
+| [`popup-research-agent`](./popup-research-agent/) | 팝업 리서치 에이전트(팝업 레이더) — 경쟁 캐릭터 팝업을 매주 월요일 출처와 함께 모으고 후보를 추린다. 조사·정리 4시간 → 1시간. |
+| [`medicube-ad-mvp`](./medicube-ad-mvp/) | 메디큐브 광고 리서치 MVP — 매일 아침 45분 걸리던 경쟁사 광고 조사를 10분 이하로 줄이는 설계서·제안서·파일럿 결과. `mvp-research-design` 스킬로 만들었다. |
+
 ## 사용 방법
 
 1. 원하는 스킬 폴더를 통째로 내려받습니다.
@@ -29,4 +36,4 @@ CJ AX 부트캠프에서 직접 만든 Claude 스킬입니다. 폴더마다 `SKI
 
 ## 실행 예시
 
-- [`mvp-research-design`](./mvp-research-design/SKILL.md)로 만든 메디큐브 경쟁사 광고 소재 리서치 MVP: [폴더 보기](https://github.com/gayeonit4usgy/daejeon_01/tree/main/mvp/medicube) (설계서 `mvp.md`·`mvp.html`, 제안서, 아침회의 파일럿 결과)
+- [`mvp-research-design`](./mvp-research-design/SKILL.md)로 만든 메디큐브 경쟁사 광고 소재 리서치 MVP: [폴더 보기](./medicube-ad-mvp/) (설계서 `mvp.md`·`mvp.html`, 제안서, 아침회의 파일럿 결과)

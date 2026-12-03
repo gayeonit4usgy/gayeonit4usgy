@@ -91,7 +91,7 @@
 <td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/3Hs77KExBW3VhXk7jLfmrn"><img src="assets/popup-radar-deck.png" width="100%" alt="팝업 레이더 발표 — 조사·정리 4시간에서 1시간으로, 왜 만들었고 어떻게 쓰는지 — 발표 보기" /></a></td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top"><a href="ai-skills/medicube-ad-mvp/"><img src="assets/medicube-mvp.png" width="49%" alt="메디큐브 경쟁사 리서치 MVP — 손으로 하던 아침 조사를 AI 에이전트로 줄이기. — 폴더 보기" /></a></td>
+<td colspan="2" align="center" valign="top"><a href="https://claude.ai/artifact/L8GyhAepAHjQ3w1wwRa75J"><img src="assets/medicube-mvp.png" width="49%" alt="메디큐브 경쟁사 리서치 MVP — 손으로 하던 아침 조사를 AI 에이전트로 줄이기. — MVP 보기" /></a></td>
 </tr>
 </table>
 
@@ -99,7 +99,7 @@
 <table>
 <tr><th>분야</th><th>직접 만든 스킬</th><th>하는 일</th></tr>
 <tr><td rowspan="2" align="center">AI 에이전트<br />· MVP</td><td><a href="ai-skills/popup-research-agent/">팝업 리서치 에이전트</a></td><td>경쟁 캐릭터 팝업을 매주 출처와 함께 모으고 후보 추리기 · 4시간 → 1시간</td></tr>
-<tr><td><a href="ai-skills/medicube-ad-mvp/">메디큐브 광고 MVP</a></td><td>매일 아침 경쟁사 광고 조사 45분 → 10분 이하, 설계서·제안서·파일럿 결과</td></tr>
+<tr><td><a href="https://claude.ai/artifact/L8GyhAepAHjQ3w1wwRa75J">메디큐브 광고 MVP</a></td><td>매일 아침 경쟁사 광고 조사 45분 → 10분 이하, 설계서·제안서·파일럿 결과</td></tr>
 <tr><td rowspan="4" align="center">조사·기획</td><td><a href="ai-skills/mvp-research-design/SKILL.md">mvp-research-design</a></td><td>손으로 하던 경쟁사 조사를 AI 에이전트로 줄이는 MVP 설계서</td></tr>
 <tr><td><a href="ai-skills/persona-cjm/SKILL.md">persona-cjm</a></td><td>5-Whys 퍼소나 · 고객여정지도 · 페인포인트 우선순위 기획서</td></tr>
 <tr><td><a href="ai-skills/persona-journey/SKILL.md">persona-journey</a></td><td>고객·브랜드 페르소나 설계와 리뷰 데이터로 가설 검증</td></tr>

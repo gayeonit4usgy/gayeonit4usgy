@@ -36,7 +36,8 @@
 <td width="50%" align="center" valign="top"><a href="assets/seedi-animation.mp4"><img src="assets/seedi-animation.png" width="100%" alt="씨앗이 애니메이션 — 엄마가 밤새 만든 가방이 터졌다 · 세로형 숏폼 — 영상 보기" /></a></td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="49%" alt="씨앗이 컴퍼니 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와. — 상황판 열기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="100%" alt="씨앗이 컴퍼니 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와. — 상황판 열기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="character-goods/pet-plush-keyring/"><img src="assets/pet-plush-goods.png" width="100%" alt="동기 반려동물 플러시 키링 — AI 프롬프트로 만든 캐릭터를 마플샵 아크릴 키링 15개로 제작, 홍보 콘텐츠 조건으로 할인 협상 — 과정 보기" /></a></td>
 </tr>
 </table>
 <br /><br />

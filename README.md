@@ -16,12 +16,14 @@
 
 <p>씨앗이의 말투와 에피소드를 쓰고,<br />이미지·영상·게임으로 만나게 합니다.</p>
 <p>사람이 캐릭터에게 마음을 주는 순간에 관심이 많습니다.</p>
+<p><sub>브런치에서는 일본 워킹홀리데이에서 만난 사람·풍경·음식 이야기를 씁니다.</sub></p>
 
 <!-- ③ 바로가기 버튼: href="..." 안의 주소만 바꾸면 링크가 바뀌어요 -->
 <br />
-<a href="https://www.instagram.com/maknaeuchebu/"><img src="assets/btn-instagram.png" width="27%" alt="씨앗이 인스타그램" /></a>
-<a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/btn-game.png" width="27%" alt="게임 시작하기" /></a>
-<a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/btn-company.png" width="27%" alt="컴퍼니 상황판" /></a>
+<a href="https://www.instagram.com/maknaeuchebu/"><img src="assets/btn-instagram.png" width="23%" alt="씨앗이 인스타그램" /></a>
+<a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/btn-game.png" width="23%" alt="게임 시작하기" /></a>
+<a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/btn-company.png" width="23%" alt="컴퍼니 상황판" /></a>
+<a href="https://brunch.co.kr/@it4usgy"><img src="assets/btn-brunch.png" width="23%" alt="브런치 — 워킹홀리데이 에세이" /></a>
 
 <br /><br /><br />
 

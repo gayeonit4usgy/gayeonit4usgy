@@ -22,7 +22,7 @@ README.md 안에 ①~⑨ 번호 메모를 달아 두었어요. 메모는 GitHub 
 | 파일 | 어디에 쓰이나 |
 |---|---|
 | banner.png | 맨 위 배너 |
-| btn-instagram.png / btn-game.png / btn-company.png | 바로가기 버튼 3개 |
+| btn-instagram.png / btn-game.png / btn-company.png / btn-brunch.png | 바로가기 버튼 4개 |
 | section-ai.png / section-video.png / section-brand.png | 섹션 제목 띠 |
 | seedi-game.gif | 씨앗이 뉴스 게임 (움직이는 카드) |
 | seedi-shortform.gif / seedi-shortform-video.mp4 | 씨앗이 AI 숏폼 카드 / 눌렀을 때 원본 영상 |

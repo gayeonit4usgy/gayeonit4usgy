@@ -71,9 +71,6 @@
 <td width="50%" align="center" valign="top"><a href="assets/kvca-full.webp"><img src="assets/kvca.png" width="100%" alt="한국벤처캐피탈 — 기관 분석 · 슬로건 · 전략 방향 기획 — 제안 화면 보기" /></a></td>
 <td width="50%" align="center" valign="top"><a href="https://drive.google.com/file/d/1A4UUO8_DbpQQjINirjJFaFPlZMdXXjfF/view?usp=drivesdk"><img src="assets/gunpo.png" width="100%" alt="달빛 아래 군포 안에 — 범바위골 호랑이 편 · 설화 콘텐츠 기획 · AI 영상 · 프리미어 편집 — 영상 보기" /></a></td>
 </tr>
-<tr>
-<td colspan="2" align="center" valign="top"><a href="https://claude.ai/artifact/XTb6h5erP7XZs62iyzfyYf"><img src="assets/wellcare.png" width="49%" alt="CJ웰케어 포트폴리오(가정 제안) — 한 번 사게 하는 것보다, 매일 먹게 하는 것. — 포트폴리오 보기" /></a></td>
-</tr>
 </table>
 <br /><br />
 

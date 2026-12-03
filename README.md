@@ -50,7 +50,7 @@
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><a href="https://youtu.be/FXY4TidN8M8?si=SzbB8XD7ICGtBS19"><img src="assets/bizflix.png" width="100%" alt="비즈플릭스 기업 홍보 — B급 홈쇼핑 레퍼런스 리서치 · 팀 대상 — 영상 보러 가기" /></a></td>
-<td width="50%" align="center" valign="top"><a href="https://www.instagram.com/p/CH7trdxnW3e/?igsh=MWlzZjM1cWNzcnFkMQ=="><img src="assets/daejeon.png" width="100%" alt="대전여지도 — 영화 촬영지·지역 이야기 기획 · 촬영 · 편집 — 콘텐츠 보러 가기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://youtu.be/4EXly1GSziU"><img src="assets/daejeon.png" width="100%" alt="대전여지도 — 영화 촬영지·지역 이야기 기획 · 촬영 · 편집 — 영상 보기" /></a><br /><a href="https://youtu.be/4EXly1GSziU"><img src="assets/btn-daejeon-video.png" width="38%" alt="대전여지도 영상 보기" /></a> <a href="https://www.instagram.com/p/CH7trdxnW3e/?igsh=MWlzZjM1cWNzcnFkMQ=="><img src="assets/btn-daejeon-cardnews.png" width="38%" alt="대전여지도 카드뉴스 보기" /></a></td>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="top"><a href="https://drive.google.com/file/d/1K-YmS3EjOQ3c4gfWC-5R-dhRurjetmfP/view?usp=drivesdk"><img src="assets/gift-film.png" width="49%" alt="단편영화 〈선물〉 — 대학 시절 만든 단편영화 — 영상 보기 (구글 드라이브)" /></a></td>

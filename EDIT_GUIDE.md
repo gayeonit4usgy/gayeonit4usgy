@@ -33,6 +33,7 @@ README.md 안에 ①~⑨ 번호 메모를 달아 두었어요. 메모는 GitHub 
 | chungchun.png / campus-news.png / bizflix.png / daejeon.png | 영상·스토리 카드 |
 | aviation / saemaeul / kvca / gunpo (.png) | 브랜드·SNS 카드 |
 | popup-radar.png / popup-radar-deck.png / medicube-mvp.png | AI 활용능력의 팝업 레이더·발표·메디큐브 MVP 카드 |
+| wellcare.png | CJ웰케어 포트폴리오(가정 제안) 카드 |
 | 같은 이름-full.webp | 카드를 눌렀을 때 열리는 큰 작업 화면 |
 
 ## 주의

@@ -29,7 +29,7 @@ README.md 안에 ①~⑨ 번호 메모를 달아 두었어요. 메모는 GitHub 
 | seedi-company.png | 씨앗이 컴퍼니 상황판 카드 |
 | seedi-animation.png / seedi-animation.mp4 | 씨앗이 애니메이션 카드 / 눌렀을 때 영상 |
 | gift-film.png | 단편영화 〈선물〉 카드 (영상은 구글 드라이브 링크) |
-| gunpo-video.mp4 | 달빛 아래 군포 안에 카드를 눌렀을 때 영상 |
+| (구글 드라이브 링크) | 달빛 아래 군포 안에 카드를 눌렀을 때 영상 |
 | chungchun.png / campus-news.png / bizflix.png / daejeon.png | 영상·스토리 카드 |
 | aviation / saemaeul / kvca / gunpo (.png) | 브랜드·SNS 카드 |
 | 같은 이름-full.webp | 카드를 눌렀을 때 열리는 큰 작업 화면 |

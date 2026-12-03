@@ -68,7 +68,7 @@
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><a href="assets/kvca-full.webp"><img src="assets/kvca.png" width="100%" alt="한국벤처캐피탈 — 기관 분석 · 슬로건 · 전략 방향 기획 — 제안 화면 보기" /></a></td>
-<td width="50%" align="center" valign="top"><a href="assets/gunpo-video.mp4"><img src="assets/gunpo.png" width="100%" alt="달빛 아래 군포 안에 — 범바위골 호랑이 편 · 설화 콘텐츠 기획 · AI 영상 · 프리미어 편집 — 영상 보기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://drive.google.com/file/d/1A4UUO8_DbpQQjINirjJFaFPlZMdXXjfF/view?usp=drivesdk"><img src="assets/gunpo.png" width="100%" alt="달빛 아래 군포 안에 — 범바위골 호랑이 편 · 설화 콘텐츠 기획 · AI 영상 · 프리미어 편집 — 영상 보기" /></a></td>
 </tr>
 </table>
 <br /><br />

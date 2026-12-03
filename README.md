@@ -34,7 +34,8 @@
 <td width="50%" align="center" valign="top"><a href="assets/seedi-shortform-video.mp4"><img src="assets/seedi-shortform.gif" width="100%" alt="씨앗이 AI 숏폼 — 캐릭터 장면 연출 · Higgsfield 영상 제작 — 원본 영상 보기" /></a></td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="49%" alt="씨앗이 컴퍼니 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와. — 상황판 열기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="100%" alt="씨앗이 컴퍼니 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와. — 상황판 열기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="assets/seedi-animation.mp4"><img src="assets/seedi-animation.png" width="100%" alt="씨앗이 애니메이션 — 엄마가 밤새 만든 가방이 터졌다 · 세로형 숏폼 — 영상 보기" /></a></td>
 </tr>
 </table>
 <br /><br />
@@ -51,6 +52,9 @@
 <td width="50%" align="center" valign="top"><a href="https://youtu.be/FXY4TidN8M8?si=SzbB8XD7ICGtBS19"><img src="assets/bizflix.png" width="100%" alt="비즈플릭스 기업 홍보 — B급 홈쇼핑 레퍼런스 리서치 · 팀 대상 — 영상 보러 가기" /></a></td>
 <td width="50%" align="center" valign="top"><a href="https://www.instagram.com/p/CH7trdxnW3e/?igsh=MWlzZjM1cWNzcnFkMQ=="><img src="assets/daejeon.png" width="100%" alt="대전여지도 — 영화 촬영지·지역 이야기 기획 · 촬영 · 편집 — 콘텐츠 보러 가기" /></a></td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top"><a href="https://drive.google.com/file/d/1K-YmS3EjOQ3c4gfWC-5R-dhRurjetmfP/view?usp=drivesdk"><img src="assets/gift-film.png" width="49%" alt="단편영화 〈선물〉 — 대학 시절 만든 단편영화 — 영상 보기 (구글 드라이브)" /></a></td>
+</tr>
 </table>
 <br /><br />
 
@@ -64,7 +68,7 @@
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><a href="assets/kvca-full.webp"><img src="assets/kvca.png" width="100%" alt="한국벤처캐피탈 — 기관 분석 · 슬로건 · 전략 방향 기획 — 제안 화면 보기" /></a></td>
-<td width="50%" align="center" valign="top"><a href="assets/gunpo-full.webp"><img src="assets/gunpo.png" width="100%" alt="달빛 아래 군포 안에 — 설화 콘텐츠 기획 · AI 영상 · 프리미어 편집 — 작업 화면 보기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="assets/gunpo-video.mp4"><img src="assets/gunpo.png" width="100%" alt="달빛 아래 군포 안에 — 범바위골 호랑이 편 · 설화 콘텐츠 기획 · AI 영상 · 프리미어 편집 — 영상 보기" /></a></td>
 </tr>
 </table>
 <br /><br />

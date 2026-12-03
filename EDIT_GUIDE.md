@@ -1,0 +1,37 @@
+# README 수정 가이드
+
+GitHub 웹에서 바로 고칠 수 있어요. 파일을 열고 오른쪽 위 연필(✏️) 버튼 → 고치기 → 아래 초록 **Commit changes** 버튼을 누르면 끝이에요.
+
+README.md 안에 ①~⑨ 번호 메모를 달아 두었어요. 메모는 GitHub 화면에는 보이지 않아요.
+
+## 자주 고치는 것
+
+| 하고 싶은 것 | 고치는 곳 |
+|---|---|
+| 소개 문구 바꾸기 | README.md의 ② 아래 글자를 고치기. `<br />`는 줄바꿈 |
+| 버튼 링크 바꾸기 | ③ 아래 `href="..."` 따옴표 안 주소만 바꾸기 |
+| 카드 링크 바꾸기 | 각 카드의 `<a href="...">` 주소 바꾸기 |
+| 카드 이미지 바꾸기 | assets 폴더에 **같은 이름**으로 새 이미지 올리기 (Add file → Upload files) |
+| 카드 하나 더 넣기 | 기존 `<td ...>...</td>` 한 줄을 복사해서 붙여넣고, 이미지·링크만 바꾸기. 한 `<tr>` 줄에 `<td>`는 2개까지 |
+| 카드 빼기 | 그 카드의 `<td ...>...</td>` 한 줄 지우기 |
+| 도구 목록 바꾸기 | ⑦ 아래 글자 고치기 |
+| GitHub 통계 빼기 | ⑧의 `<details>`부터 `</details>`까지 지우기 |
+
+## assets 폴더 파일
+
+| 파일 | 어디에 쓰이나 |
+|---|---|
+| banner.png | 맨 위 배너 |
+| btn-instagram.png / btn-game.png / btn-company.png | 바로가기 버튼 3개 |
+| section-ai.png / section-video.png / section-brand.png | 섹션 제목 띠 |
+| seedi-game.gif | 씨앗이 뉴스 게임 (움직이는 카드) |
+| seedi-shortform.gif / seedi-shortform-video.mp4 | 씨앗이 AI 숏폼 카드 / 눌렀을 때 원본 영상 |
+| seedi-company.png | 씨앗이 컴퍼니 상황판 카드 |
+| chungchun.png / campus-news.png / bizflix.png / daejeon.png | 영상·스토리 카드 |
+| aviation / saemaeul / kvca / gunpo (.png) | 브랜드·SNS 카드 |
+| 같은 이름-full.webp | 카드를 눌렀을 때 열리는 큰 작업 화면 |
+
+## 주의
+
+- 카드 이미지 안의 제목·설명 글자는 그림이라서 README에서 못 고쳐요. 바꾸려면 이미지 파일을 새로 만들어 같은 이름으로 올리세요.
+- 수정 전 상태로 되돌리고 싶으면 레포의 **History(커밋 기록)**에서 이전 버전을 볼 수 있어요.

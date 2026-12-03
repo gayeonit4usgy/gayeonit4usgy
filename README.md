@@ -77,6 +77,31 @@
 
 <p><sub>썸네일을 누르면 영상·프로젝트 또는 포트폴리오의 작업 화면이 열립니다.</sub></p>
 
+<!-- ⑦-1 AI 활용능력: 표 안 글자와 링크를 고치면 돼요. 배지는 shields.io 주소의 이름만 바꾸면 돼요 -->
+<h3>🤖 AI 활용능력</h3>
+<p><sub>CJ AX 부트캠프(2026.10 – 2027.01)에서 배우고, 반복 업무를 AI 에이전트로 직접 줄여 봤어요.</sub></p>
+
+<table>
+<tr><td align="center"><b>도구</b></td><td><img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" /> <img src="https://img.shields.io/badge/Higgsfield-111111?style=flat-square" alt="Higgsfield" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" alt="Slack" /></td></tr>
+<tr><td align="center"><b>할 수 있는 것</b></td><td><img src="https://img.shields.io/badge/스킬%20설계·제작-557D9C?style=flat-square" alt="스킬 설계·제작" /> <img src="https://img.shields.io/badge/AI%20에이전트%20자동화-557D9C?style=flat-square" alt="AI 에이전트 자동화" /> <img src="https://img.shields.io/badge/리서치%20MVP-557D9C?style=flat-square" alt="리서치 MVP" /> <img src="https://img.shields.io/badge/AI%20이미지·영상-557D9C?style=flat-square" alt="AI 이미지·영상" /> <img src="https://img.shields.io/badge/HTML%20페이지·발표자료-557D9C?style=flat-square" alt="HTML 페이지·발표자료" /></td></tr>
+</table>
+
+<table>
+<tr><th>분야</th><th>직접 만든 스킬</th><th>하는 일</th></tr>
+<tr><td rowspan="4" align="center">조사·기획</td><td><a href="ai-skills/mvp-research-design/SKILL.md">mvp-research-design</a></td><td>손으로 하던 경쟁사 조사를 AI 에이전트로 줄이는 MVP 설계서</td></tr>
+<tr><td><a href="ai-skills/persona-cjm/SKILL.md">persona-cjm</a></td><td>5-Whys 퍼소나 · 고객여정지도 · 페인포인트 우선순위 기획서</td></tr>
+<tr><td><a href="ai-skills/persona-journey/SKILL.md">persona-journey</a></td><td>고객·브랜드 페르소나 설계와 리뷰 데이터로 가설 검증</td></tr>
+<tr><td><a href="ai-skills/copy-team-painpoints/SKILL.md">copy-team-painpoints</a></td><td>페인포인트 100개 → 핵심 3개와 카피 앵글</td></tr>
+<tr><td rowspan="5" align="center">AI 콘텐츠 제작<br /><sub>(Higgsfield)</sub></td><td><a href="ai-skills/higgs-ads-scripter/SKILL.md">higgs-ads-scripter</a></td><td>상품 링크로 광고 제작 브리프 (표시광고법 체크 포함)</td></tr>
+<tr><td><a href="ai-skills/higgs-ads-creator/SKILL.md">higgs-ads-creator</a></td><td>브리프로 한글 카피 포스터 6장 · 쇼츠/롱폼 광고 영상</td></tr>
+<tr><td><a href="ai-skills/higgs-3d-shorts-creator/SKILL.md">higgs-3d-shorts-creator</a></td><td>음식 캐릭터가 말하는 6초 픽사풍 3D 쇼츠</td></tr>
+<tr><td><a href="ai-skills/higgs-explainer-studio/SKILL.md">higgs-explainer-studio</a></td><td>한국어 내레이션 설명 영상 (최대 3분)</td></tr>
+<tr><td><a href="ai-skills/higgs-logo-studio/SKILL.md">higgs-logo-studio</a></td><td>질문 4개로 로고 시안 → 투명 PNG · 파비콘 세트</td></tr>
+</table>
+
+<p><a href="ai-skills/"><b>스킬 폴더 전체 보기</b></a> · <a href="https://github.com/gayeonit4usgy/daejeon_01"><b>부트캠프 결과물 레포 보기</b></a></p>
+
+<br />
 <!-- ⑦ 사용하는 도구: 글자만 고치면 돼요 -->
 <details>
 <summary><b>사용하는 도구</b></summary>

@@ -55,7 +55,7 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top"><a href="https://www.youtube.com/@%EC%B2%AD%EC%B6%98%EC%9D%B4%EC%97%AC-m9y"><img src="assets/chungchun.png" width="100%" alt="웹드라마 〈청춘이여〉 — 기획 · 대본 작성 · 촬영 참여 — 영상 보러 가기" /></a></td>
-<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=-YiDZb_mkuc"><img src="assets/campus-news.png" width="100%" alt="교내 뉴스 콘텐츠 — 촬영 · 편집 · 나레이션 원고 작성 — 영상 보러 가기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=-YiDZb_mkuc"><img src="assets/campus-news.png" width="100%" alt="교내 뉴스 〈군산대학교 언론사〉 — 기획제작팀 기자 · 촬영 · 편집 · 나레이션 원고 작성 — 영상 보러 가기" /></a></td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><a href="https://youtu.be/FXY4TidN8M8?si=SzbB8XD7ICGtBS19"><img src="assets/bizflix.png" width="100%" alt="비즈플릭스 기업 홍보 — B급 홈쇼핑 레퍼런스 리서치 · 팀 대상 — 영상 보러 가기" /></a></td>

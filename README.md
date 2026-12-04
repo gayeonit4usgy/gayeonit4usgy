@@ -5,14 +5,14 @@
 <div align="center">
 
 <!-- ① 배너: 폴더에서 사진과 종이가 올라오는 움직이는 이미지 (assets/banner.gif) -->
-<img src="assets/banner.gif" width="100%" alt="분홍 파일 폴더에서 송가연 소개 카드, 씨앗이 폴라로이드, 꼬물이 폴라로이드가 올라오는 배너 — 귀여워서 한 번 보는 캐릭터에서, 내일도 찾아보고 싶은 캐릭터로." />
+<img src="assets/banner.gif" width="100%" alt="분홍 파일 폴더에서 송가연 소개 카드, 씨앗이 폴라로이드, 꼬물이 폴라로이드가 올라오는 배너 — 좋아하는 걸 오래 하려고, 잘하는 법을 배우는 중이에요." />
 
 <br /><br />
 
 <!-- ② 타이핑 문구: lines= 뒤의 문장을 바꾸면 돼요 (문장 사이는 ; ) / 소개 문구는 아래 글자를 그대로 고치면 돼요 -->
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=24&duration=2800&pause=900&color=8A7650&center=true&vCenter=true&width=640&height=44&lines=%EC%94%A8%EC%95%97%EC%9D%B4%EC%9D%98%20%EB%A7%90%ED%88%AC%EC%99%80%20%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C%EB%A5%BC%20%EC%8D%A8%EC%9A%94;%EC%BA%90%EB%A6%AD%ED%84%B0%EB%A5%BC%20%EA%B2%8C%EC%9E%84%C2%B7%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%C2%B7%EA%B5%BF%EC%A6%88%EB%A1%9C%20%EB%A7%8C%EB%82%98%EA%B2%8C%20%ED%95%B4%EC%9A%94;%EB%B0%98%EB%B3%B5%20%EC%97%85%EB%AC%B4%EB%8A%94%20AI%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C%20%EB%A7%A1%EA%B2%A8%EC%9A%94" alt="씨앗이의 말투와 에피소드를 써요 · 캐릭터를 게임·애니메이션·굿즈로 만나게 해요 · 반복 업무는 AI 에이전트에게 맡겨요" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=24&duration=2800&pause=900&color=8A7650&center=true&vCenter=true&width=640&height=44&lines=%EC%A2%8B%EC%95%84%ED%95%98%EA%B2%8C%20%EB%90%98%EB%A9%B4%20%EC%9D%BC%EB%8B%A8%20%EB%A7%8C%EB%93%A4%EC%96%B4%20%EB%B4%90%EC%9A%94;%EB%B0%98%EB%B3%B5%EB%90%98%EB%8A%94%20%EC%9D%BC%EC%9D%80%20AI%ED%95%9C%ED%85%8C%20%EB%A7%A1%EA%B2%A8%EC%9A%94;%EB%82%A8%EC%9D%80%20%EC%8B%9C%EA%B0%84%EC%9D%80%20%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EC%97%90%20%EC%8D%A8%EC%9A%94" alt="좋아하게 되면 일단 만들어 봐요 · 반복되는 일은 AI한테 맡겨요 · 남은 시간은 아이디어에 써요" />
 
-<p>씨앗이의 말투와 에피소드를 쓰고, 이미지·영상·게임으로 만나게 합니다.<br />사람이 캐릭터에게 마음을 주는 순간에 관심이 많습니다.</p>
+<p>좋아하게 되면 이것저것 만들어 보는 중입니다.<br />캐릭터는 게임이 되고, 동기들 반려동물은 키링이 되고, 매일 하던 조사는 AI 에이전트가 됐어요.</p>
 
 <!-- ③ 바로가기 버튼: href="..." 안의 주소만 바꾸면 링크가 바뀌어요 -->
 <br />
@@ -215,6 +215,6 @@
 </details>
 <br /><br />
 <!-- ⑨ 마무리: assets/footer.png -->
-<img src="assets/footer.png" width="100%" alt="작은 캐릭터에서 시작해, 오래 기억되는 이야기로. — SONG GAYEON · CONTENT PORTFOLIO" />
+<img src="assets/footer.png" width="100%" alt="좋아하게 되면, 또 뭔가 만들고 있을 거예요. — SONG GAYEON · CONTENT PORTFOLIO" />
 
 </div>

@@ -25,7 +25,9 @@ README.md 안에 ①~⑨ 번호 메모를 달아 두었어요. 메모는 GitHub 
 |---|---|
 | banner.png | 맨 위 배너 |
 | btn-instagram.png / btn-game.png / btn-company.png / btn-brunch.png | 바로가기 버튼 4개 |
-| section-ai.png / section-video.png / section-brand.png | 섹션 제목 띠 |
+| section-ai / section-video / section-brand / section-skills / section-career (.png) | 섹션 제목 스티커 01~05 |
+| nav-ip / nav-video / nav-brand / nav-ai / nav-career (.png) | 맨 위 목차 버튼 |
+| footer.png | 맨 아래 마무리 문구 |
 | seedi-game.gif | 씨앗이 뉴스 게임 (움직이는 카드) |
 | seedi-company.png | 씨앗이 컴퍼니 상황판 카드 |
 | pet-plush-goods.png | 동기 반려동물 플러시 키링 카드 (자세한 내용은 character-goods 폴더) |

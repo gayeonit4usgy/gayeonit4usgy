@@ -10,12 +10,10 @@
 
 <br /><br />
 
-<!-- ② 소개 문구: 아래 글자를 그대로 고치면 돼요 (<br />는 줄바꿈) -->
-<p><sub>송가연 · 콘텐츠 기획</sub></p>
-<h1>귀여워서 한 번 보는 캐릭터에서,<br />내일도 찾아보고 싶은 캐릭터로.</h1>
+<!-- ② 타이핑 문구: lines= 뒤의 문장을 바꾸면 돼요 (문장 사이는 ; ) / 소개 문구는 아래 글자를 그대로 고치면 돼요 -->
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=24&duration=2800&pause=900&color=8A7650&center=true&vCenter=true&width=640&height=44&lines=%EC%94%A8%EC%95%97%EC%9D%B4%EC%9D%98%20%EB%A7%90%ED%88%AC%EC%99%80%20%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C%EB%A5%BC%20%EC%8D%A8%EC%9A%94;%EC%BA%90%EB%A6%AD%ED%84%B0%EB%A5%BC%20%EA%B2%8C%EC%9E%84%C2%B7%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%C2%B7%EA%B5%BF%EC%A6%88%EB%A1%9C%20%EB%A7%8C%EB%82%98%EA%B2%8C%20%ED%95%B4%EC%9A%94;%EB%B0%98%EB%B3%B5%20%EC%97%85%EB%AC%B4%EB%8A%94%20AI%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C%20%EB%A7%A1%EA%B2%A8%EC%9A%94" alt="씨앗이의 말투와 에피소드를 써요 · 캐릭터를 게임·애니메이션·굿즈로 만나게 해요 · 반복 업무는 AI 에이전트에게 맡겨요" />
 
-<p>씨앗이의 말투와 에피소드를 쓰고,<br />이미지·영상·게임으로 만나게 합니다.</p>
-<p>사람이 캐릭터에게 마음을 주는 순간에 관심이 많습니다.</p>
+<p>씨앗이의 말투와 에피소드를 쓰고, 이미지·영상·게임으로 만나게 합니다.<br />사람이 캐릭터에게 마음을 주는 순간에 관심이 많습니다.</p>
 <p><sub>브런치에서는 일본 워킹홀리데이에서 만난 사람·풍경·음식 이야기를 씁니다.</sub></p>
 
 <!-- ③ 바로가기 버튼: href="..." 안의 주소만 바꾸면 링크가 바뀌어요 -->
@@ -27,8 +25,18 @@
 
 <br /><br /><br />
 
+<!-- ③-1 목차 버튼: 누르면 아래 섹션으로 이동해요 -->
+<a href="#ip"><img src="assets/nav-ip.png" width="18%" alt="01 캐릭터 IP" /></a>
+<a href="#video"><img src="assets/nav-video.png" width="18%" alt="02 영상" /></a>
+<a href="#brand"><img src="assets/nav-brand.png" width="18%" alt="03 브랜드" /></a>
+<a href="#ai"><img src="assets/nav-ai.png" width="18%" alt="04 AI 활용" /></a>
+<a href="#career"><img src="assets/nav-career.png" width="18%" alt="05 이력" /></a>
+
+<br /><br />
+
 <!-- ④ 씨앗이 · AI 프로젝트 카드 (한 줄에 <td> 두 개 = 카드 두 장) -->
-<img src="assets/section-ai.png" width="100%" alt="씨앗이 · AI 프로젝트" />
+<a id="ip"></a>
+<img src="assets/section-ai.png" width="100%" alt="01 씨앗이 · 캐릭터 IP" />
 
 <table>
 <tr>
@@ -43,6 +51,7 @@
 <br /><br />
 
 <!-- ⑤ 영상 · 스토리 콘텐츠 카드 -->
+<a id="video"></a>
 <img src="assets/section-video.png" width="100%" alt="영상 · 스토리 콘텐츠" />
 
 <table>
@@ -61,6 +70,7 @@
 <br /><br />
 
 <!-- ⑥ 브랜드 · SNS 기획 경험 카드 -->
+<a id="brand"></a>
 <img src="assets/section-brand.png" width="100%" alt="브랜드 · SNS 기획 경험" />
 
 <table>
@@ -78,7 +88,8 @@
 <p><sub>썸네일을 누르면 영상·프로젝트 또는 포트폴리오의 작업 화면이 열립니다.</sub></p>
 
 <!-- ⑦-1 AI 활용능력: 표 안 글자와 링크를 고치면 돼요. 배지는 shields.io 주소의 이름만 바꾸면 돼요 -->
-<h3>🤖 AI 활용능력</h3>
+<a id="ai"></a>
+<img src="assets/section-skills.png" width="100%" alt="04 AI 활용능력" />
 <p><sub>CJ AX 부트캠프(2026.10 – 2027.01)에서 배우고, 반복 업무를 AI 에이전트로 직접 줄여 봤어요.</sub></p>
 
 <table>
@@ -117,6 +128,9 @@
 
 <br />
 <!-- ⑦-2 이력: 사실 카드(확정본 v3) 기준. 표 안 글자를 그대로 고치면 돼요 -->
+<a id="career"></a>
+<img src="assets/section-career.png" width="100%" alt="05 이력" />
+
 <h3>💼 Experience</h3>
 
 <table>
@@ -202,8 +216,7 @@
 <p><sub>공개 데이터 기준이며, 언어 비율은 숙련도를 뜻하지 않습니다.</sub></p>
 </details>
 <br /><br />
-<!-- ⑨ 마무리 문구 -->
-<p>작은 캐릭터에서 시작해, 오래 기억되는 이야기로.</p>
-<p><sub>SONG GAYEON · CONTENT PORTFOLIO</sub></p>
+<!-- ⑨ 마무리: assets/footer.png -->
+<img src="assets/footer.png" width="100%" alt="작은 캐릭터에서 시작해, 오래 기억되는 이야기로. — SONG GAYEON · CONTENT PORTFOLIO" />
 
 </div>

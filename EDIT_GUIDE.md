@@ -31,7 +31,7 @@ README.md 안에 ①~⑨ 번호 메모를 달아 두었어요. 메모는 GitHub 
 | seedi-game.gif | 씨앗이 뉴스 게임 (움직이는 카드) |
 | seedi-company.png | 씨앗이 컴퍼니 상황판 카드 |
 | pet-plush-goods.png | 동기 반려동물 플러시 키링 카드 (자세한 내용은 character-goods 폴더) |
-| seedi-animation.png / seedi-animation.mp4 | 씨앗이 애니메이션 카드 / 눌렀을 때 영상 |
+| seedi-animation.gif | 씨앗이 애니메이션 카드 (폴더 안에서 클립이 움직여요, 누르면 구글 드라이브 영상) |
 | gift-film.png | 단편영화 〈선물〉 카드 (영상은 구글 드라이브 링크) |
 | (구글 드라이브 링크) | 달빛 아래 군포 안에 카드를 눌렀을 때 영상 |
 | chungchun.png / campus-news.png / bizflix.png / daejeon.png | 영상·스토리 카드 |

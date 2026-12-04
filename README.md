@@ -39,7 +39,7 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/seedi-game.gif" width="100%" alt="씨앗이 뉴스 게임 — 씨앗이와 대화하고, 편지를 만나는 작은 우체국. — 게임 해보기" /></a></td>
-<td width="50%" align="center" valign="top"><a href="assets/seedi-animation.mp4"><img src="assets/seedi-animation.png" width="100%" alt="씨앗이 애니메이션 — 엄마가 밤새 만든 가방이 터졌다 · 세로형 숏폼 — 영상 보기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://drive.google.com/file/d/1HYFAH0oNt2yjB7SwnoHooCTHJ2HRRmwI/view?usp=drivesdk"><img src="assets/seedi-animation.gif" width="100%" alt="씨앗이 애니메이션 — 엄마가 밤새 만든 가방이 터졌다 · 세로형 숏폼 — 영상 보기" /></a></td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="100%" alt="씨앗이 컴퍼니 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와. — 상황판 열기" /></a></td>

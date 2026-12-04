@@ -23,7 +23,7 @@
 <a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/btn-company.png" width="23%" alt="컴퍼니 상황판" /></a>
 <a href="https://brunch.co.kr/@it4usgy"><img src="assets/btn-brunch.png" width="23%" alt="브런치 — 워킹홀리데이 에세이" /></a>
 
-<br /><br /><br />
+<br /><br />
 
 <!-- ③-1 목차 버튼: 누르면 아래 섹션으로 이동해요 -->
 <a href="#ip"><img src="assets/nav-ip.png" width="18%" alt="01 캐릭터 IP" /></a>

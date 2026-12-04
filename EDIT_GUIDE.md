@@ -1,51 +1,45 @@
 # README 수정 가이드
 
 GitHub 웹에서 바로 고칠 수 있어요. 파일을 열고 오른쪽 위 연필(✏️) 버튼 → 고치기 → 아래 초록 **Commit changes** 버튼을 누르면 끝이에요.
-README.md 안의 회색 메모(`<!-- -->`)는 GitHub 화면에는 보이지 않아요.
 
-## 구조
+README.md 안에 ①~⑨ 번호 메모를 달아 두었어요. 메모는 GitHub 화면에는 보이지 않아요.
 
-| 순서 | 내용 | 고치는 곳 |
-|---|---|---|
-| ① | 어두운 이름 헤더 | `assets/cl-header.png` 이미지를 같은 이름으로 교체 |
-| ② | 타이핑 문구 | 이미지 주소의 `lines=` 뒤 문장 (문장 사이는 `;`) |
-| ③ | 소개 · 목차 | 글자를 그대로 고치기 |
-| 01–06 | 프로젝트 | 아래 "프로젝트 한 개의 구성" 참고 |
-| More Works | 영상·스토리 카드 7개 (접기) | 카드 한 장 = `<td>…</td>` 한 줄 |
-| AI 활용능력 | 배지 표 + 스킬 표 (접기) | 표 안 글자와 링크 |
-| 이력 | 경력·활동·학력·수상 표 | 표 안 글자. 한 줄 추가는 `<tr>…</tr>` 복사 |
+## 자주 고치는 것
 
-## 프로젝트 한 개의 구성
-
-```
-<img src="assets/cl-label-01.png" …>      ← 번호 라벨
-### 제목                                   ← 글자 그대로 고치기
-설명 문장 (**굵게** 가능)                   ← 글자 그대로 고치기
-<a href="링크"><img src="assets/cl-shot-…">  ← 큰 화면 이미지
-<img src="assets/cl-metrics-….png">        ← 숫자 카드 (없는 프로젝트도 있음)
-<a href="링크"><img src="assets/cl-btn-….png"></a>  ← 검정 버튼
----                                         ← 구분선
-```
-
-- **순서 바꾸기:** `<!-- 프로젝트 0N -->`부터 다음 `---`까지 통째로 잘라서 옮기면 돼요. 번호 라벨은 그림이라 번호를 바꾸려면 알려주세요.
-- **프로젝트 빼기:** 같은 범위를 지우면 돼요.
-- **버튼 링크 바꾸기:** 버튼의 `href="..."`만 바꾸면 돼요.
-
-## 이미지 파일
-
-| 파일 | 쓰이는 곳 |
+| 하고 싶은 것 | 고치는 곳 |
 |---|---|
-| cl-header.png | 맨 위 헤더 |
-| cl-label-01 ~ 06.png | 프로젝트 번호 라벨 |
-| cl-shot-*.png / cl-shot-game.gif | 프로젝트 큰 화면 (game은 움직이는 GIF) |
-| cl-metrics-*.png | 숫자 카드 |
-| cl-btn-*.png | 검정 버튼 |
-| chungchun · campus-news · bizflix · daejeon · gift-film · gunpo · wellcare (.png) | More Works 카드 |
-| btn-daejeon-video · btn-daejeon-cardnews (.png) | 대전여지도 카드 아래 버튼 |
-| aviation · saemaeul · kvca -full.webp | 제안서 버튼을 눌렀을 때 열리는 큰 화면 |
-| seedi-animation.mp4 | 애니메이션 보기 버튼 |
+| 소개 문구 바꾸기 | README.md의 ② 아래 글자를 고치기. `<br />`는 줄바꿈 |
+| 버튼 링크 바꾸기 | ③ 아래 `href="..."` 따옴표 안 주소만 바꾸기 |
+| 카드 링크 바꾸기 | 각 카드의 `<a href="...">` 주소 바꾸기 |
+| 카드 이미지 바꾸기 | assets 폴더에 **같은 이름**으로 새 이미지 올리기 (Add file → Upload files) |
+| 카드 하나 더 넣기 | 기존 `<td ...>...</td>` 한 줄을 복사해서 붙여넣고, 이미지·링크만 바꾸기. 한 `<tr>` 줄에 `<td>`는 2개까지 |
+| 카드 빼기 | 그 카드의 `<td ...>...</td>` 한 줄 지우기 |
+| 경력·활동·학력·수상 고치기 | ⑦-2 아래 표의 글자를 고치기. 한 줄 추가는 <tr>…</tr> 한 줄 복사 |
+| 도구 목록 바꾸기 | ⑦ 아래 글자 고치기 |
+| AI 활용능력 표 고치기 | ⑦-1 아래 표의 글자·링크 고치기. 스킬 파일은 ai-skills 폴더에 있어요 |
+| GitHub 통계 빼기 | ⑧의 `<details>`부터 `</details>`까지 지우기 |
+
+## assets 폴더 파일
+
+| 파일 | 어디에 쓰이나 |
+|---|---|
+| banner.gif | 맨 위 움직이는 폴더 배너 |
+| btn-instagram.png / btn-game.png / btn-company.png / btn-brunch.png | 바로가기 버튼 4개 |
+| section-ai / section-video / section-brand / section-skills / section-career (.png) | 섹션 제목 폴더 탭 01~05 |
+| nav-ip / nav-video / nav-brand / nav-ai / nav-career (.png) | 맨 위 목차 폴더 탭 |
+| footer.png | 맨 아래 닫힌 폴더 마무리 |
+| seedi-game.gif | 씨앗이 뉴스 게임 (움직이는 카드) |
+| seedi-company.png | 씨앗이 컴퍼니 상황판 카드 |
+| pet-plush-goods.png | 동기 반려동물 플러시 키링 카드 (자세한 내용은 character-goods 폴더) |
+| seedi-animation.png / seedi-animation.mp4 | 씨앗이 애니메이션 카드 / 눌렀을 때 영상 |
+| gift-film.png | 단편영화 〈선물〉 카드 (영상은 구글 드라이브 링크) |
+| (구글 드라이브 링크) | 달빛 아래 군포 안에 카드를 눌렀을 때 영상 |
+| chungchun.png / campus-news.png / bizflix.png / daejeon.png | 영상·스토리 카드 |
+| aviation / saemaeul / kvca / gunpo (.png) | 브랜드·SNS 카드 |
+| popup-radar.png / popup-radar-deck.png / medicube-mvp.png / wellcare.png | AI 활용능력의 팝업 레이더·발표·메디큐브 MVP·CJ웰케어 카드 |
+| 같은 이름-full.webp | 카드를 눌렀을 때 열리는 큰 작업 화면 |
 
 ## 주의
 
-- 헤더·숫자 카드·버튼은 글자가 그림이라 README에서 못 고쳐요. 바꾸고 싶으면 말씀해 주세요.
-- 수정 전으로 되돌리고 싶으면 레포의 **History(커밋 기록)**에서 이전 버전을 볼 수 있어요.
+- 카드 이미지 안의 제목·설명 글자는 그림이라서 README에서 못 고쳐요. 바꾸려면 이미지 파일을 새로 만들어 같은 이름으로 올리세요.
+- 수정 전 상태로 되돌리고 싶으면 레포의 **History(커밋 기록)**에서 이전 버전을 볼 수 있어요.

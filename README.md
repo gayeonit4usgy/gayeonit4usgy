@@ -1,150 +1,56 @@
 <!--
-  ✏️ 섹션마다 메모(이런 회색 글)를 달아 두었어요. GitHub 화면에는 안 보여요.
-  글자는 그대로 고치면 되고, 링크는 href="..." 안의 주소만 바꾸면 돼요. 자세한 방법은 EDIT_GUIDE.md
+  ✏️ 이 README는 섹션마다 주석(이런 회색 메모)으로 나눠 두었어요.
+  고치는 방법은 EDIT_GUIDE.md를 보세요. 주석은 GitHub 화면에는 안 보여요.
 -->
+<div align="center">
 
-<!-- ① 헤더: assets/cl-header.png -->
-<img src="assets/cl-header.png" width="100%" alt="SONG GAYEON — 캐릭터에 이야기를 입히고, 콘텐츠로 만나게 합니다. CONTENT PLANNING · CHARACTER IP · AI AGENT" />
+<!-- ① 배너: 폴더에서 사진과 종이가 올라오는 움직이는 이미지 (assets/banner.gif) -->
+<img src="assets/banner.gif" width="100%" alt="분홍 파일 폴더에서 송가연 소개 카드, 씨앗이 폴라로이드, 꼬물이 폴라로이드가 올라오는 배너 — 귀여워서 한 번 보는 캐릭터에서, 내일도 찾아보고 싶은 캐릭터로." />
 
-<!-- ② 타이핑 문구: lines= 뒤 문장을 바꾸면 돼요 (문장 사이는 ;) -->
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=22&duration=2800&pause=900&color=1F2328&vCenter=true&width=600&height=40&lines=%EC%BA%90%EB%A6%AD%ED%84%B0%EC%97%90%20%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A5%BC%20%EC%9E%85%ED%9E%88%EB%8A%94%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EA%B8%B0%ED%9A%8D%EC%9E%90;%EC%94%A8%EC%95%97%EC%9D%B4%EC%9D%98%20%EB%A7%90%ED%88%AC%EC%99%80%20%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C%EB%A5%BC%20%EC%8D%A8%EC%9A%94;%EB%B0%98%EB%B3%B5%20%EC%97%85%EB%AC%B4%EB%8A%94%20AI%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C%20%EB%A7%A1%EA%B2%A8%EC%9A%94" alt="캐릭터에 이야기를 입히는 콘텐츠 기획자" />
+<br /><br />
 
-씨앗이라는 캐릭터의 말투와 에피소드를 쓰고, 게임·애니메이션·굿즈로 만나게 합니다. 반복되는 조사와 초안 작업은 AI 에이전트로 줄이고, 남은 시간을 이야기에 씁니다.
+<!-- ② 타이핑 문구: lines= 뒤의 문장을 바꾸면 돼요 (문장 사이는 ; ) / 소개 문구는 아래 글자를 그대로 고치면 돼요 -->
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=24&duration=2800&pause=900&color=8A7650&center=true&vCenter=true&width=640&height=44&lines=%EC%94%A8%EC%95%97%EC%9D%B4%EC%9D%98%20%EB%A7%90%ED%88%AC%EC%99%80%20%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C%EB%A5%BC%20%EC%8D%A8%EC%9A%94;%EC%BA%90%EB%A6%AD%ED%84%B0%EB%A5%BC%20%EA%B2%8C%EC%9E%84%C2%B7%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%C2%B7%EA%B5%BF%EC%A6%88%EB%A1%9C%20%EB%A7%8C%EB%82%98%EA%B2%8C%20%ED%95%B4%EC%9A%94;%EB%B0%98%EB%B3%B5%20%EC%97%85%EB%AC%B4%EB%8A%94%20AI%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C%20%EB%A7%A1%EA%B2%A8%EC%9A%94" alt="씨앗이의 말투와 에피소드를 써요 · 캐릭터를 게임·애니메이션·굿즈로 만나게 해요 · 반복 업무는 AI 에이전트에게 맡겨요" />
 
-<!-- ③ 목차 -->
-<sub><b><a href="#projects">PROJECTS</a></b> &nbsp;·&nbsp; <b><a href="#more">MORE WORKS</a></b> &nbsp;·&nbsp; <b><a href="#ai">AI 활용능력</a></b> &nbsp;·&nbsp; <b><a href="#career">이력</a></b></sub>
+<p>씨앗이의 말투와 에피소드를 쓰고, 이미지·영상·게임으로 만나게 합니다.<br />사람이 캐릭터에게 마음을 주는 순간에 관심이 많습니다.</p>
 
+<!-- ③ 바로가기 버튼: href="..." 안의 주소만 바꾸면 링크가 바뀌어요 -->
 <br />
+<a href="https://www.instagram.com/maknaeuchebu/"><img src="assets/btn-instagram.png" width="23%" alt="씨앗이 인스타그램" /></a>
+<a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/btn-game.png" width="23%" alt="게임 시작하기" /></a>
+<a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/btn-company.png" width="23%" alt="컴퍼니 상황판" /></a>
+<a href="https://brunch.co.kr/@it4usgy"><img src="assets/btn-brunch.png" width="23%" alt="브런치 — 워킹홀리데이 에세이" /></a>
 
-<a id="projects"></a>
+<br /><br />
 
-<!-- 프로젝트 01 -->
-<img src="assets/cl-label-01.png" width="60%" alt="01" />
+<!-- ③-1 목차 버튼: 누르면 아래 섹션으로 이동해요 -->
+<a href="#ip"><img src="assets/nav-ip.png" width="18%" alt="01 캐릭터 IP" /></a>
+<a href="#video"><img src="assets/nav-video.png" width="18%" alt="02 영상" /></a>
+<a href="#brand"><img src="assets/nav-brand.png" width="18%" alt="03 브랜드" /></a>
+<a href="#ai"><img src="assets/nav-ai.png" width="18%" alt="04 AI 활용" /></a>
+<a href="#career"><img src="assets/nav-career.png" width="18%" alt="05 이력" /></a>
 
-### 씨앗이 우체국
+<br /><br />
 
-직접 만든 캐릭터 **씨앗이**의 말투와 세계관을 설정하고, 씨앗이와 대화하며 편지를 만나는 **작은 우체국 게임**으로 만들었습니다. 같은 캐릭터로 AI 애니메이션과 인스타그램 콘텐츠까지 이어 가고 있어요.
+<!-- ④ 씨앗이 · AI 프로젝트 카드 (한 줄에 <td> 두 개 = 카드 두 장) -->
+<a id="ip"></a>
+<img src="assets/section-ai.png" width="100%" alt="01 씨앗이 · 캐릭터 IP" />
 
-<a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/cl-shot-game.gif" width="100%" alt="씨앗이 우체국 게임 플레이 화면" /></a>
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/seedi-game.gif" width="100%" alt="씨앗이 뉴스 게임 — 씨앗이와 대화하고, 편지를 만나는 작은 우체국. — 게임 해보기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="assets/seedi-animation.mp4"><img src="assets/seedi-animation.png" width="100%" alt="씨앗이 애니메이션 — 엄마가 밤새 만든 가방이 터졌다 · 세로형 숏폼 — 영상 보기" /></a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="100%" alt="씨앗이 컴퍼니 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와. — 상황판 열기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="character-goods/pet-plush-keyring/"><img src="assets/pet-plush-goods.png" width="100%" alt="동기 반려동물 플러시 키링 — AI 프롬프트로 만든 캐릭터를 마플샵 아크릴 키링 15개로 제작, 홍보 콘텐츠 조건으로 10% 할인 협상 — 과정 보기" /></a></td>
+</tr>
+</table>
+<br /><br />
 
-<img src="assets/cl-metrics-seedi.png" width="100%" alt="씨앗이 우체국 주요 숫자" />
-
-<p>
-<a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/cl-btn-game.png" height="44" alt="게임 하러 가기" /></a>
-<a href="assets/seedi-animation.mp4"><img src="assets/cl-btn-anim.png" height="44" alt="애니메이션 보기" /></a>
-<a href="https://www.instagram.com/maknaeuchebu/"><img src="assets/cl-btn-insta.png" height="44" alt="인스타그램" /></a>
-</p>
-
-<br />
-
----
-
-<!-- 프로젝트 02 -->
-<img src="assets/cl-label-02.png" width="60%" alt="02" />
-
-### 씨앗이 컴퍼니 상황판
-
-대본·홍보 초안처럼 **반복되는 콘텐츠 작업을 역할별 AI 에이전트에게 나눠 맡기고**, 진행 상황을 한 화면에서 확인하는 상황판입니다. 광고에서 카드뉴스·릴스까지 만드는 **에이전트 팀 운영 지침**도 함께 만들었어요.
-
-<a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/cl-shot-company.png" width="100%" alt="씨앗이 컴퍼니 상황판 화면" /></a>
-
-<p>
-<a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/cl-btn-company.png" height="44" alt="상황판 열기" /></a>
-<a href="https://claude.ai/artifact/LN7bEdGyUvD7sqcKynWzwu"><img src="assets/cl-btn-adteam.png" height="44" alt="에이전트 팀 보기" /></a>
-</p>
-
-<br />
-
----
-
-<!-- 프로젝트 03 -->
-<img src="assets/cl-label-03.png" width="60%" alt="03" />
-
-### 동기 반려동물 플러시 키링
-
-부트캠프 동기들의 반려동물을 3D 플러시 캐릭터로 바꾸는 **AI 프롬프트를 직접 만들어 공유**하고, 공유 드라이브로 이미지를 모아 **마플샵에서 실제 굿즈로 제작**했습니다. 홍보 콘텐츠를 올리는 조건으로 **10% 할인**도 받아냈어요.
-
-<a href="character-goods/pet-plush-keyring/"><img src="assets/cl-shot-goods.png" width="100%" alt="프롬프트로 만든 플러시 캐릭터 꼬물이" /></a>
-
-<img src="assets/cl-metrics-goods.png" width="100%" alt="동기 반려동물 플러시 키링 주요 숫자" />
-
-<p>
-<a href="character-goods/pet-plush-keyring/"><img src="assets/cl-btn-goods.png" height="44" alt="과정 · 프롬프트 보기" /></a>
-</p>
-
-<br />
-
----
-
-<!-- 프로젝트 04 -->
-<img src="assets/cl-label-04.png" width="60%" alt="04" />
-
-### 팝업 레이더 · 리서치 에이전트
-
-캐릭터 팝업 기획자가 흩어진 경쟁 팝업을 손으로 찾던 일을, **매주 월요일 출처가 붙은 목록으로 자동 정리**하는 AI 에이전트로 줄였습니다. 동선·예약·보고까지 한 화면에서 보고, **최종 채택은 사람이 결정**하도록 설계했어요.
-
-<a href="https://claude.ai/artifact/C6qMWtLH5nM2sfhe2yMHuX"><img src="assets/cl-shot-radar.png" width="100%" alt="팝업 레이더 화면" /></a>
-
-<img src="assets/cl-metrics-radar.png" width="100%" alt="팝업 레이더 · 리서치 에이전트 주요 숫자" />
-
-<p>
-<a href="https://claude.ai/artifact/C6qMWtLH5nM2sfhe2yMHuX"><img src="assets/cl-btn-radar.png" height="44" alt="레이더 열기" /></a>
-<a href="https://claude.ai/artifact/3Hs77KExBW3VhXk7jLfmrn"><img src="assets/cl-btn-deck.png" height="44" alt="발표 보기" /></a>
-<a href="ai-skills/popup-research-agent/"><img src="assets/cl-btn-radar-doc.png" height="44" alt="설계 보기" /></a>
-</p>
-
-<br />
-
----
-
-<!-- 프로젝트 05 -->
-<img src="assets/cl-label-05.png" width="60%" alt="05" />
-
-### 메디큐브 광고 리서치 MVP
-
-매일 아침 손으로 하던 **경쟁사 광고·리뷰 조사를 AI 에이전트로 줄이는** MVP입니다. 직접 만든 `mvp-research-design` 스킬로 설계서·제안서를 만들고, 아침 회의용 결과 페이지로 파일럿을 돌렸어요.
-
-<a href="https://claude.ai/artifact/L8GyhAepAHjQ3w1wwRa75J"><img src="assets/cl-shot-mvp.png" width="100%" alt="메디큐브 MVP 요약" /></a>
-
-<img src="assets/cl-metrics-mvp.png" width="100%" alt="메디큐브 광고 리서치 MVP 주요 숫자" />
-
-<p>
-<a href="https://claude.ai/artifact/L8GyhAepAHjQ3w1wwRa75J"><img src="assets/cl-btn-mvp.png" height="44" alt="MVP 보기" /></a>
-<a href="ai-skills/medicube-ad-mvp/"><img src="assets/cl-btn-mvp-files.png" height="44" alt="파일 보기" /></a>
-</p>
-
-<br />
-
----
-
-<!-- 프로젝트 06 -->
-<img src="assets/cl-label-06.png" width="60%" alt="06" />
-
-### AE 인턴 · 수주 제안서 3건
-
-광고대행사 AE 인턴 때 **본인 포함 2명이 작성한 제안서 3건이 수주**됐고(계약 합계 4.8억 원, 회사 성과), 저는 **전략 파트**를 맡았습니다. 새마을금고 제안서에서 직접 기획한 **사투리 금융상품 소개 영상은 실제 인스타그램에 게시**되어 있어요.
-
-<a href="assets/saemaeul-full.webp"><img src="assets/cl-shot-proposal.png" width="100%" alt="항공일자리센터 · 새마을금고 · 한국벤처캐피탈 제안서 화면" /></a>
-
-<img src="assets/cl-metrics-proposal.png" width="100%" alt="AE 인턴 · 수주 제안서 3건 주요 숫자" />
-
-<p>
-<a href="assets/aviation-full.webp"><img src="assets/cl-btn-aviation.png" height="44" alt="항공일자리센터" /></a>
-<a href="assets/saemaeul-full.webp"><img src="assets/cl-btn-saemaeul.png" height="44" alt="새마을금고" /></a>
-<a href="assets/kvca-full.webp"><img src="assets/cl-btn-kvca.png" height="44" alt="한국벤처캐피탈" /></a>
-</p>
-
-<br />
-
----
-
-<a id="more"></a>
-
-## 🎬 More Works
-
-<details>
-<summary><b>영상 · 스토리 · 포트폴리오 더 보기 (7개)</b> — 눌러서 펼치기</summary>
-<br />
+<!-- ⑤ 영상 · 스토리 콘텐츠 카드 -->
+<a id="video"></a>
+<img src="assets/section-video.png" width="100%" alt="영상 · 스토리 콘텐츠" />
 
 <table>
 <tr>
@@ -156,33 +62,50 @@
 <td width="50%" align="center" valign="top"><a href="https://youtu.be/4EXly1GSziU"><img src="assets/daejeon.png" width="100%" alt="대전여지도 — 영화 촬영지·지역 이야기 기획 · 촬영 · 편집 — 영상 보기" /></a><br /><a href="https://youtu.be/4EXly1GSziU"><img src="assets/btn-daejeon-video.png" width="38%" alt="대전여지도 영상 보기" /></a> <a href="https://www.instagram.com/p/CH7trdxnW3e/?igsh=MWlzZjM1cWNzcnFkMQ=="><img src="assets/btn-daejeon-cardnews.png" width="38%" alt="대전여지도 카드뉴스 보기" /></a></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><a href="https://drive.google.com/file/d/1K-YmS3EjOQ3c4gfWC-5R-dhRurjetmfP/view?usp=drivesdk"><img src="assets/gift-film.png" width="100%" alt="단편영화 〈선물〉 — 대학 시절 만든 단편영화 — 영상 보기 (구글 드라이브)" /></a></td>
-<td width="50%" align="center" valign="top"><a href="https://drive.google.com/file/d/1A4UUO8_DbpQQjINirjJFaFPlZMdXXjfF/view?usp=drivesdk"><img src="assets/gunpo.png" width="100%" alt="달빛 아래 군포 안에 — 범바위골 호랑이 편 · 설화 콘텐츠 기획 · AI 영상 · 프리미어 편집 — 영상 보기" /></a></td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/XTb6h5erP7XZs62iyzfyYf"><img src="assets/wellcare.png" width="100%" alt="CJ웰케어 포트폴리오(가상 제안) — 한 번 사게 하는 것보다, 매일 먹게 하는 것. — 포트폴리오 보기" /></a></td>
-<td width="50%"></td>
+<td colspan="2" align="center" valign="top"><a href="https://drive.google.com/file/d/1K-YmS3EjOQ3c4gfWC-5R-dhRurjetmfP/view?usp=drivesdk"><img src="assets/gift-film.png" width="49%" alt="단편영화 〈선물〉 — 대학 시절 만든 단편영화 — 영상 보기 (구글 드라이브)" /></a></td>
 </tr>
 </table>
+<br /><br />
 
-</details>
+<!-- ⑥ 브랜드 · SNS 기획 경험 카드 -->
+<a id="brand"></a>
+<img src="assets/section-brand.png" width="100%" alt="브랜드 · SNS 기획 경험" />
 
-<br />
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="assets/aviation-full.webp"><img src="assets/aviation.png" width="100%" alt="항공일자리센터 — 채널 브랜딩 · 제안서 전략 파트 — 제안 화면 보기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="assets/saemaeul-full.webp"><img src="assets/saemaeul.png" width="100%" alt="새마을금고 — 지역성 인사이트 · 영상 콘텐츠 기획 — 제안 화면 보기" /></a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="assets/kvca-full.webp"><img src="assets/kvca.png" width="100%" alt="한국벤처캐피탈 — 기관 분석 · 슬로건 · 전략 방향 기획 — 제안 화면 보기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://drive.google.com/file/d/1A4UUO8_DbpQQjINirjJFaFPlZMdXXjfF/view?usp=drivesdk"><img src="assets/gunpo.png" width="100%" alt="달빛 아래 군포 안에 — 범바위골 호랑이 편 · 설화 콘텐츠 기획 · AI 영상 · 프리미어 편집 — 영상 보기" /></a></td>
+</tr>
+</table>
+<br /><br />
 
+<p><sub>썸네일을 누르면 영상·프로젝트 또는 포트폴리오의 작업 화면이 열립니다.</sub></p>
+
+<!-- ⑦-1 AI 활용능력: 표 안 글자와 링크를 고치면 돼요. 배지는 shields.io 주소의 이름만 바꾸면 돼요 -->
 <a id="ai"></a>
-
-## 🤖 AI 활용능력
-
-<sub>CJ AX 부트캠프(2026.10 – 2027.01)에서 배우고, 반복 업무를 AI 에이전트로 직접 줄여 봤어요.</sub>
+<img src="assets/section-skills.png" width="100%" alt="04 AI 활용능력" />
+<p><sub>CJ AX 부트캠프(2026.10 – 2027.01)에서 배우고, 반복 업무를 AI 에이전트로 직접 줄여 봤어요.</sub></p>
 
 <table>
 <tr><td align="center"><b>도구</b></td><td><img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" /> <img src="https://img.shields.io/badge/Higgsfield-111111?style=flat-square" alt="Higgsfield" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" alt="Slack" /></td></tr>
 <tr><td align="center"><b>할 수 있는 것</b></td><td><img src="https://img.shields.io/badge/스킬%20설계·제작-557D9C?style=flat-square" alt="스킬 설계·제작" /> <img src="https://img.shields.io/badge/AI%20에이전트%20자동화-557D9C?style=flat-square" alt="AI 에이전트 자동화" /> <img src="https://img.shields.io/badge/리서치%20MVP-557D9C?style=flat-square" alt="리서치 MVP" /> <img src="https://img.shields.io/badge/AI%20이미지·영상-557D9C?style=flat-square" alt="AI 이미지·영상" /> <img src="https://img.shields.io/badge/HTML%20페이지·발표자료-557D9C?style=flat-square" alt="HTML 페이지·발표자료" /></td></tr>
 </table>
 
-<details>
-<summary><b>직접 만든 스킬 · 에이전트 보기 (11개)</b> — 눌러서 펼치기</summary>
-<br />
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/C6qMWtLH5nM2sfhe2yMHuX"><img src="assets/popup-radar.png" width="100%" alt="리서치 · 팝업 레이더 — 캐릭터 팝업을 매주 찾아 동선·예약·보고까지 한 번에. — 레이더 열기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/3Hs77KExBW3VhXk7jLfmrn"><img src="assets/popup-radar-deck.png" width="100%" alt="팝업 레이더 발표 — 조사·정리 4시간에서 1시간으로, 왜 만들었고 어떻게 쓰는지 — 발표 보기" /></a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/L8GyhAepAHjQ3w1wwRa75J"><img src="assets/medicube-mvp.png" width="100%" alt="메디큐브 경쟁사 리서치 MVP — 손으로 하던 아침 조사를 AI 에이전트로 줄이기. — MVP 보기" /></a></td>
+<td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/XTb6h5erP7XZs62iyzfyYf"><img src="assets/wellcare.png" width="100%" alt="CJ웰케어 포트폴리오(가상 제안) — 한 번 사게 하는 것보다, 매일 먹게 하는 것. — 포트폴리오 보기" /></a></td>
+</tr>
+</table>
+
 
 <table>
 <tr><th>분야</th><th>직접 만든 스킬</th><th>하는 일</th></tr>
@@ -199,21 +122,14 @@
 <tr><td><a href="ai-skills/higgs-logo-studio/SKILL.md">higgs-logo-studio</a></td><td>질문 4개로 로고 시안 → 투명 PNG · 파비콘 세트</td></tr>
 </table>
 
-</details>
-
-<p>
-<a href="ai-skills/"><img src="assets/cl-btn-skills.png" height="44" alt="스킬 폴더" /></a>
-<a href="https://github.com/gayeonit4usgy/daejeon_01"><img src="assets/cl-btn-bootcamp.png" height="44" alt="부트캠프 결과물" /></a>
-</p>
+<p><a href="ai-skills/"><b>스킬 폴더 전체 보기</b></a> · <a href="https://github.com/gayeonit4usgy/daejeon_01"><b>부트캠프 결과물 레포 보기</b></a></p>
 
 <br />
-
+<!-- ⑦-2 이력: 사실 카드(확정본 v3) 기준. 표 안 글자를 그대로 고치면 돼요 -->
 <a id="career"></a>
+<img src="assets/section-career.png" width="100%" alt="05 이력" />
 
-## 💼 이력
-
-<!-- 이력: 사실 카드(확정본 v3) 기준. 표 안 글자를 그대로 고치면 돼요 -->
-<h3>Experience</h3>
+<h3>💼 Experience</h3>
 
 <table>
 <tr>
@@ -242,7 +158,7 @@
 
 <br />
 
-<h3>Activities</h3>
+<h3>🎬 Activities</h3>
 
 <table>
 <tr><td width="22%" valign="top"><b>2023.09 – 2024.02</b></td><td valign="top"><b>군산대 인문도시센터</b> 학생연구원 — 일본·한자 고서 목차 정리, 포토샵 훼손 보정, 기관 방문 촬영·아카이빙</td></tr>
@@ -255,7 +171,7 @@
 
 <br />
 
-<h3>Education & Certificates</h3>
+<h3>🎓 Education & Certificates</h3>
 
 <table>
 <tr><td width="22%" valign="top"><b>2026.10 – 2027.01</b></td><td valign="top"><b>CJ올리브네트웍스 AX 부트캠프</b> (K-뉴딜 아카데미) · 수강 중, 2027.01 수료 예정</td></tr>
@@ -265,7 +181,7 @@
 
 <br />
 
-<h3>Awards</h3>
+<h3>🏆 Awards</h3>
 
 <table>
 <tr><td width="22%" valign="top"><b>2023.11</b></td><td valign="top">비즈플릭스 기업분석 프로젝트 <b>대상(영상)</b> · 군산대 대학일자리플러스센터 <sub>(4명 팀 수상)</sub></td></tr>
@@ -277,6 +193,28 @@
 
 <br />
 
----
+<!-- ⑦ 사용하는 도구: 글자만 고치면 돼요 -->
+<details>
+<summary><b>사용하는 도구</b></summary>
+<br />
+<p>콘텐츠 제작 · Photoshop / Premiere Pro<br />AI 활용 · Claude / ChatGPT / Higgsfield<br />작업 기록 · GitHub</p>
+</details>
 
-<sub>개인 포트폴리오입니다. AI·HTML 프로젝트는 개인 학습용 작업이며, 언급된 기업·기관과 제휴·후원 관계가 없습니다. 제안서 화면은 인턴 당시 참여한 작업입니다. &nbsp;·&nbsp; <a href="https://brunch.co.kr/@it4usgy">브런치</a></sub>
+<br />
+<!-- ⑧ GitHub 통계 카드 (위 3개 라이트 모드, 아래 3개 다크 모드). 필요 없으면 <details>부터 </details>까지 지우세요 -->
+<details>
+<summary><b>GitHub Activity</b></summary>
+<br />
+<p><a href="https://github.com/gayeonit4usgy#gh-light-mode-only"><img width="70%" src="https://github-readme-stats.vercel.app/api?username=gayeonit4usgy&amp;show_icons=true&amp;hide_rank=true&amp;title_color=557D9C&amp;text_color=435C68&amp;icon_color=7FA8D6&amp;bg_color=FFFEF8&amp;border_color=E7E3D0#gh-light-mode-only" alt="GitHub 활동 통계" /></a></p>
+<p><a href="https://github.com/gayeonit4usgy#gh-light-mode-only"><img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gayeonit4usgy&amp;layout=compact&amp;title_color=557D9C&amp;text_color=435C68&amp;icon_color=7FA8D6&amp;bg_color=FFFEF8&amp;border_color=E7E3D0#gh-light-mode-only" alt="공개 저장소 언어 통계" /></a></p>
+<p><a href="https://github.com/gayeonit4usgy#gh-light-mode-only"><img width="70%" src="https://streak-stats.demolab.com/?user=gayeonit4usgy&amp;background=FFFEF8&amp;ring=7FA8D6&amp;fire=7FA8D6&amp;border=E7E3D0&amp;currStreakLabel=557D9C&amp;sideLabels=557D9C&amp;currStreakNum=435C68&amp;sideNums=435C68&amp;dates=435C68#gh-light-mode-only" alt="GitHub 연속 기여 기록" /></a></p>
+<p><a href="https://github.com/gayeonit4usgy#gh-dark-mode-only"><img width="70%" src="https://github-readme-stats.vercel.app/api?username=gayeonit4usgy&amp;show_icons=true&amp;hide_rank=true&amp;title_color=A8C6E7&amp;text_color=FFF7D6&amp;icon_color=FFE08A&amp;bg_color=283C4B&amp;border_color=526C80#gh-dark-mode-only" alt="GitHub 활동 통계" /></a></p>
+<p><a href="https://github.com/gayeonit4usgy#gh-dark-mode-only"><img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gayeonit4usgy&amp;layout=compact&amp;title_color=A8C6E7&amp;text_color=FFF7D6&amp;icon_color=FFE08A&amp;bg_color=283C4B&amp;border_color=526C80#gh-dark-mode-only" alt="공개 저장소 언어 통계" /></a></p>
+<p><a href="https://github.com/gayeonit4usgy#gh-dark-mode-only"><img width="70%" src="https://streak-stats.demolab.com/?user=gayeonit4usgy&amp;background=283C4B&amp;ring=FFE08A&amp;fire=FFE08A&amp;border=526C80&amp;currStreakLabel=A8C6E7&amp;sideLabels=A8C6E7&amp;currStreakNum=FFF7D6&amp;sideNums=FFF7D6&amp;dates=FFF7D6#gh-dark-mode-only" alt="GitHub 연속 기여 기록" /></a></p>
+<p><sub>공개 데이터 기준이며, 언어 비율은 숙련도를 뜻하지 않습니다.</sub></p>
+</details>
+<br /><br />
+<!-- ⑨ 마무리: assets/footer.png -->
+<img src="assets/footer.png" width="100%" alt="작은 캐릭터에서 시작해, 오래 기억되는 이야기로. — SONG GAYEON · CONTENT PORTFOLIO" />
+
+</div>

@@ -122,7 +122,7 @@
 <tr><td><a href="ai-skills/higgs-logo-studio/SKILL.md">higgs-logo-studio</a></td><td>질문 4개로 로고 시안 → 투명 PNG · 파비콘 세트</td></tr>
 </table>
 
-<p><a href="ai-skills/"><b>스킬 폴더 전체 보기</b></a> · <a href="https://github.com/gayeonit4usgy/daejeon_01"><b>부트캠프 결과물 레포 보기</b></a></p>
+<p><a href="ai-skills/"><b>스킬 폴더 전체 보기</b></a></p>
 
 <br />
 <!-- ⑦-2 이력: 사실 카드(확정본 v3) 기준. 표 안 글자를 그대로 고치면 돼요 -->

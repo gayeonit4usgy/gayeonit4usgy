@@ -59,7 +59,7 @@
 <td width="33%" align="center"><img src="team-project/sowongil/images/screen-walk.jpg" width="100%" alt="2D 공간에서 명당을 미리 걸어 보는 화면" /><br /><sub>2D 공간 미리 걷기</sub></td>
 </tr>
 <tr>
-<td colspan="3" align="center"><img src="team-project/sowongil/images/zodiac-tiger.webp" width="100%" alt="내 사주 캐릭터 — 호랑이 다섯 색" /><br /><a href="https://drive.google.com/file/d/1Bo1dV3SxViWDjAT7ai44nDsZc74HmMTZ/view?usp=drivesdk"><b>▶ 시연 영상 보기</b></a> · <a href="https://sowongil-team05.vercel.app">사이트 바로가기</a> · <a href="team-project/sowongil/">STAR 정리 자세히 보기</a></td>
+<td colspan="3" align="center"><a href="https://drive.google.com/file/d/1Bo1dV3SxViWDjAT7ai44nDsZc74HmMTZ/view?usp=drivesdk"><b>▶ 시연 영상 보기</b></a> · <a href="https://sowongil-team05.vercel.app">사이트 바로가기</a> · <a href="team-project/sowongil/">STAR 정리 자세히 보기</a></td>
 </tr>
 </table>
 <br /><br />

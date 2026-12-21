@@ -47,8 +47,21 @@
 </tr>
 </table>
 
-<!-- ④-1 팀 프로젝트 소원길: 자세한 내용은 team-project/sowongil 폴더 -->
-<p><a href="team-project/sowongil/"><b>팀 프로젝트 · 소원길 — 사주로 찾는 대전·충청 명당 여행 (데이터·캐릭터 담당)</b></a></p>
+<!-- ④-1 팀 프로젝트 소원길: 큰 그림을 누르면 시연 영상(구글 드라이브). 자세한 정리는 team-project/sowongil 폴더 -->
+<br />
+<table>
+<tr>
+<td colspan="3" align="center"><a href="https://drive.google.com/file/d/1Bo1dV3SxViWDjAT7ai44nDsZc74HmMTZ/view?usp=drivesdk"><img src="team-project/sowongil/images/yun-beomi.webp" width="100%" alt="소원길 안내 캐릭터 윤 도령과 아기 호랑이 범이 — 시연 영상 보기" /></a><br /><b>팀 프로젝트 · 소원길</b> — 사주로 찾는 대전·충청 명당 여행<br /><sub>CJ AX 부트캠프 5조 · 2026.12 · 데이터·캐릭터 담당 · 공식 관광 데이터 4,800여 곳을 명당 88곳에 연결 · 캐릭터 윤 도령·범이와 사주 캐릭터 60종 제작</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center"><img src="team-project/sowongil/images/screen-top3.jpg" width="100%" alt="나에게 맞는 명당 3곳 추천 화면" /><br /><sub>나에게 맞는 명당 3곳</sub></td>
+<td width="33%" align="center"><img src="team-project/sowongil/images/screen-course.jpg" width="100%" alt="동네 가게로 짠 하루 코스 화면" /><br /><sub>동네 가게 하루 코스</sub></td>
+<td width="33%" align="center"><img src="team-project/sowongil/images/screen-walk.jpg" width="100%" alt="2D 공간에서 명당을 미리 걸어 보는 화면" /><br /><sub>2D 공간 미리 걷기</sub></td>
+</tr>
+<tr>
+<td colspan="3" align="center"><img src="team-project/sowongil/images/zodiac-tiger.webp" width="100%" alt="내 사주 캐릭터 — 호랑이 다섯 색" /><br /><a href="https://drive.google.com/file/d/1Bo1dV3SxViWDjAT7ai44nDsZc74HmMTZ/view?usp=drivesdk"><b>▶ 시연 영상 보기</b></a> · <a href="https://sowongil-team05.vercel.app">사이트 바로가기</a> · <a href="team-project/sowongil/">STAR 정리 자세히 보기</a></td>
+</tr>
+</table>
 <br /><br />
 
 <!-- ⑤ 영상 · 스토리 콘텐츠 카드 -->

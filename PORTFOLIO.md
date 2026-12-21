@@ -46,6 +46,9 @@
 <td width="50%" align="center" valign="top"><a href="character-goods/pet-plush-keyring/"><img src="assets/pet-plush-goods.png" width="100%" alt="동기 반려동물 플러시 키링 — AI 프롬프트로 만든 캐릭터를 마플샵 아크릴 키링 15개로 제작, 홍보 콘텐츠 조건으로 10% 할인 협상 — 과정 보기" /></a></td>
 </tr>
 </table>
+
+<!-- ④-1 팀 프로젝트 소원길: 자세한 내용은 team-project/sowongil 폴더 -->
+<p><a href="team-project/sowongil/"><b>팀 프로젝트 · 소원길 — 사주로 찾는 대전·충청 명당 여행 (데이터·캐릭터 담당)</b></a></p>
 <br /><br />
 
 <!-- ⑤ 영상 · 스토리 콘텐츠 카드 -->
